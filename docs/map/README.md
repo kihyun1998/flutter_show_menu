@@ -3,7 +3,7 @@
 The territory map: notes on what this package does, what else moves when
 you touch each part, and what each part was decided on. A comment's why,
 its trap and its measured value go to a note here (the rule is in
-[`CLAUDE.md`](../../CLAUDE.md#comments)).
+[`AGENTS.md`](../../AGENTS.md#comments)).
 
 <!-- grill-map build stamp: 18c00d1 -->
 <!-- grill-map synced at: 3376eeb (2026-10-25) -->

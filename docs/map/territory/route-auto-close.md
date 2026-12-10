@@ -49,7 +49,7 @@ See the hole below.
 
 ## Known holes / open
 
-- **The `catch` around listener removal is unproven.** `CLAUDE.md` requires a
+- **The `catch` around listener removal is unproven.** `AGENTS.md` requires a
   defensive `catch` to be shown reachable from SDK source. Read against the
   local SDK checkout at 3.41.9: `ModalRoute.animation` is a `ProxyAnimation`,
   and `removeStatusListener` on `AnimationLocalStatusListenersMixin` and on

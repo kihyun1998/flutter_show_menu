@@ -2,7 +2,7 @@
 
 ## What this project is
 
-An `OverlayEntry`-based drop-in `showMenu` replacement for Flutter (see `CLAUDE.md`).
+An `OverlayEntry`-based drop-in `showMenu` replacement for Flutter (see `AGENTS.md`).
 
 ## References
 

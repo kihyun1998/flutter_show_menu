@@ -9,7 +9,7 @@ rectangle, the Overlay and the route from it, once, when it is shown.
 ## Governing decisions
 
 **None.** The contract is stated in
-[`CLAUDE.md`](../../../CLAUDE.md#identity--invariants-the-boundary) and
+[`AGENTS.md`](../../../AGENTS.md#identity--invariants-the-boundary) and
 nowhere in a decision record.
 [ADR-0003](../../adr/0003-group-menu-configuration-by-cohesion.md#decision)
 keeps `context` as a top-level parameter ("the anchor") but does not decide
