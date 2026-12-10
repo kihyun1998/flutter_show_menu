@@ -57,6 +57,15 @@ The process is written here and in
   `subosito/flutter-action` move together.
 - Every Dependabot PR is labelled `needs-triage`. Dependabot ignores a
   label the repository does not define, and this one is defined.
+- **Publishing is a tag push, approved in GitHub.** Pushing a `v<version>` tag
+  runs `.github/workflows/publish.yml`, which waits for approval in the GitHub
+  environment `pub.dev` and then runs `flutter pub publish --force` with the
+  OIDC token `dart-lang/setup-dart` fetches, on Flutter 3.41.9, the CI pin.
+  pub.dev accepts the upload only because its admin page names this repository,
+  the tag pattern `v{{version}}` and that environment, and only when
+  `pubspec.yaml`'s `version` equals the tag's (dart.dev "Automated publishing",
+  read 2026-12-10). The tag push asks for a publish; approving the run is the
+  publish.
 
 ## Code
 
@@ -64,6 +73,7 @@ The process is written here and in
 - `pubspec.yaml`
 - `CHANGELOG.md`
 - `.github/dependabot.yml`
+- `.github/workflows/publish.yml`
 
 ## Reference behaviour
 
